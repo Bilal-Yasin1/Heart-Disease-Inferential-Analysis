@@ -1,0 +1,25 @@
+{
+  "dataset_name": "heartdisease.csv",
+  "num_samples": 2000,
+  "features": 8,
+  "accuracy_scratch": 0.8585,
+  "accuracy_sklearn": 0.8195,
+  "selected_features": [
+    "age",
+    "sex",
+    "cp",
+    "chol",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "ca"
+  ],
+  "removed_features": [
+    "trestbps",
+    "fbs",
+    "restecg",
+    "slope",
+    "thal"
+  ],
+  "observations": ""
+}
