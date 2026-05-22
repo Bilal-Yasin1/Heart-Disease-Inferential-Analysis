@@ -42,4 +42,4 @@ Our from-scratch Mixed Naive Bayes algorithm outperformed the standard scikit-le
    ```
    *(The dataset `heart_disease.csv` will be automatically downloaded if not present).*
    
-Alternatively, you can open and run `notebooks/INFERENTIAL_PROJECT.ipynb` using Jupyter.
+Alternatively, you can open and run `notebooks/Note_Book.ipynb` using Jupyter.
